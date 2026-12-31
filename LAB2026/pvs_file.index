@@ -1,0 +1,77 @@
+# This PVS File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to PVS Debug Environment malfunction.
+# 
+"Run Directory" internal none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026
+"Current Directory" internal none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23
+"Cadence Directory" internal none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/.cadence/
+"Job Signature" internal none IPVS_1794992043_2004700
+"PVS Job Mode" internal none lvs
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/.preset.autosave
+"Technology Name" internal none "gpdk045_pvs"
+"Technology RuleSet" internal none "default"
+"Technology Mapping File" internal none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/pvtech.lib
+"Technology Rule File" internal none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/.technology.rul
+"PVS Version" internal none 21.12-s022
+"Binary Name" internal none pvsgui
+"PVS Build Date" internal none "Wed Feb 9 12:12:42 PST 2022"
+"PVS Job Time" internal none 1794992047
+"DFII version" internal none 6.1.8.0
+"Rule File" input text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/.technology.rul
+"Layout Scale" internal none 0.0005
+"Layout TechLib" internal none gpdk045
+"Layout Library Name" internal none LAB2026
+"Layout Cell Name" internal none tb
+"Layout View Name" internal none layout
+"Layout ConvertPin" internal text geometry
+"Layout HierDepth" internal none 32
+"Layout MaxVertices" internal none 2048
+"Layout Top Cell" internal none tb
+"Layout GDSII" input none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.gds
+"Intermediate GDSII File" output none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.gds
+"Intermediate GDSII File creation Errors" output none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/PIPO1.LOG
+"Intermediate OASIS File creation Errors" output none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/PIPO1.LOG
+"Layout ReplaceBusBitChar" input none nil
+"Layout NoConvertHalfWidthPath" input none nil
+"Schematic Library Name" internal none LAB2026
+"Schematic Cell Name" internal none tb
+"Schematic View Name" internal none schematic
+"Schematic Top Cell" internal none tb
+"Schematic Netlist" output text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.cdl
+"Extracted Spice File" output text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.spi
+"Do not check rules files before run" internal none ENABLED
+"Control File" input text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/pvslvsctl
+"CDL Out Stop List" internal text auCdl
+"CDL Out View List" internal text auCdl schematic
+"CDL Out Display Pin Information" internal none ENABLED
+"PVS Job Log" log text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/pvsuilvs.log
+"PIPO Setup File I" internal text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/pipo1.setup
+"PIPO Log I" log text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/PIPO1.LOG
+"PIPO Output I" internal text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/PIPO1.OUT
+"SI Setup File" internal text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/si.env
+"SI Log" log text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/SI.LOG
+"SI Output" log text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/SI.OUT
+"SI OSS Directory" internal none /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/
+"Simulator Mode" internal none auCdl
+"Input Layout" input none OA: LAB2026 tb layout
+"Input Schematic" input none OA: LAB2026 tb schematic
+"Output Layout Cellmap I" internal text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/lay_cellMap.txt
+"Binary Name" internal none pvsvirt
+"Comparison Report" output cls /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.rep.cls
+"Extraction Report" output erc /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.rep
+"LVS Report Options" internal none -none
+"SCONNECT RDB" output rdb /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.softchk
+"ERC Summary" output text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.sum
+"Extraction Result" internal none CLEAN
+"ERC Result" internal none EMPTY
+"UI Data" internal none ENABLED
+"Report MaxResults" internal none 1000
+"Binary Name" internal none pvs
+"Schematic Netlist" input text /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/netlist
+"Comparison Result" internal none MATCH
+"LVS Run Name" internal none tb.rep
+"PVS Version" internal none 21.12-s022
+"Binary Name" internal none pvsnvn
+"PVS Build Date" internal none "Wed Feb 9 12:12:42 PST 2022"
+"PVS Job Time" internal none 1794992060

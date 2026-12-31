@@ -1,0 +1,16 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometry"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"LAB2026"
+logFile	"/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026"
+strmFile	"/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.gds"
+strmVersion	5
+techLib	"gpdk045"
+topCell	"tb"
+view	"layout"

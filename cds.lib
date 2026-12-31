@@ -1,0 +1,11 @@
+-- Base gpdk045 library definition file	
+
+DEFINE analogLib $(compute:THIS_TOOL_INST_ROOT)/tools/dfII//etc/cdslib/artist/analogLib
+DEFINE basic $(compute:THIS_TOOL_INST_ROOT)/tools/dfII/etc/cdslib/basic
+DEFINE sheets $(compute:THIS_TOOL_INST_ROOT)/tools/dfII/etc/cdslib/sheets/US_8ths
+
+UNDEFINE gpdk045
+DEFINE gpdk045 /mnt/apps/prebuilt/eda/designkits/GPDK/gpdk045/gpdk045
+DEFINE LAB2026 /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026
+DEFINE avTech /mnt/apps/prebuilt/EDA/cadence/2022-23/RHELx86/ASSURA/tools.lnx86/assura/etc/avtech/avTech
+DEFINE strongarm_latch /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/strongarm_latch

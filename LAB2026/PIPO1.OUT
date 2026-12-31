@@ -1,0 +1,233 @@
+/bin/sh: module: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `module'
+/bin/sh: clearLmod: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `clearLmod'
+/bin/sh: source_helpers: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `source_helpers'
+/bin/sh: clearMT: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `clearMT'
+/bin/sh: ml: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `ml'
+/bin/sh: which: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `which'
+/bin/sh: wait_until_port_used: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `wait_until_port_used'
+/bin/sh: random_number: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `random_number'
+/bin/sh: port_used: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `port_used'
+/bin/sh: create_passwd: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `create_passwd'
+/bin/sh: __lmod_internal_module_cmd: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `__lmod_internal_module_cmd'
+/bin/sh: find_port: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `find_port'
+sh: module: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `module'
+sh: clearLmod: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearLmod'
+sh: source_helpers: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `source_helpers'
+sh: clearMT: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearMT'
+sh: ml: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `ml'
+sh: which: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `which'
+sh: wait_until_port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `wait_until_port_used'
+sh: random_number: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `random_number'
+sh: port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `port_used'
+sh: create_passwd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `create_passwd'
+sh: __lmod_internal_module_cmd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `__lmod_internal_module_cmd'
+sh: find_port: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `find_port'
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+sh: module: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `module'
+sh: clearLmod: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearLmod'
+sh: source_helpers: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `source_helpers'
+sh: clearMT: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearMT'
+sh: ml: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `ml'
+sh: which: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `which'
+sh: wait_until_port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `wait_until_port_used'
+sh: random_number: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `random_number'
+sh: port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `port_used'
+sh: create_passwd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `create_passwd'
+sh: __lmod_internal_module_cmd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `__lmod_internal_module_cmd'
+sh: find_port: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `find_port'
+sh: module: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `module'
+sh: clearLmod: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearLmod'
+sh: source_helpers: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `source_helpers'
+sh: clearMT: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearMT'
+sh: ml: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `ml'
+sh: which: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `which'
+sh: wait_until_port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `wait_until_port_used'
+sh: random_number: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `random_number'
+sh: port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `port_used'
+sh: create_passwd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `create_passwd'
+sh: __lmod_internal_module_cmd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `__lmod_internal_module_cmd'
+sh: find_port: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `find_port'
+sh: module: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `module'
+sh: clearLmod: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearLmod'
+sh: source_helpers: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `source_helpers'
+sh: clearMT: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearMT'
+sh: ml: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `ml'
+sh: which: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `which'
+sh: wait_until_port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `wait_until_port_used'
+sh: random_number: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `random_number'
+sh: port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `port_used'
+sh: create_passwd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `create_passwd'
+sh: __lmod_internal_module_cmd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `__lmod_internal_module_cmd'
+sh: find_port: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `find_port'
+sh: module: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `module'
+sh: clearLmod: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearLmod'
+sh: source_helpers: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `source_helpers'
+sh: clearMT: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `clearMT'
+sh: ml: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `ml'
+sh: which: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `which'
+sh: wait_until_port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `wait_until_port_used'
+sh: random_number: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `random_number'
+sh: port_used: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `port_used'
+sh: create_passwd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `create_passwd'
+sh: __lmod_internal_module_cmd: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `__lmod_internal_module_cmd'
+sh: find_port: line 1: syntax error: unexpected end of file
+sh: error importing function definition for `find_port'
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 08/09/2022 19:14 (cpgsrv11) $
+          : sub-version  IC6.1.8-64b.500.27 
+Started at: 18-Nov-2026  10:54:07
+User Name : papathadg
+Host Name : cn88.it.auth.gr
+Directory : /home/p/papathadg/prj/virtuoso-6.1.8-2022-23
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+Loading gpdk045/libInit.il ...
+	Loading gpdk045/loadCxt.ile ... done!
+	Loading context 'gpdk045' from library 'gpdk045' ... done!
+	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+	Loading gpdk045/gpdk045_customFilter.il ... done!
+	Loading gpdk045/libInitCustomExit.il ... 
+	Loading Environment Settings ...
+	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+
+  *************************************************************           
+  *              Cadence Design Systems, Inc.                 *           
+  *                                                           *           
+  *                    Generic 45nm PDK                       *           
+  *                        (gpdk045)                          *           
+  *                                                           *           
+  *************************************************************           
+	
+
+	VERSION: 6.0 (09-September-2019)
+
+done!
+Loaded gpdk045/libInit.il successfully!
+WARNING (XSTRM-20): Output Stream file '/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.gds' already exists. It will be overwritten.
+INFO (XSTRM-217): Reading the layer map file, /mnt/apps/prebuilt/EDA/designkits/GPDK/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 LAB2026
+strmFile                                /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb.gds
+topCell                                 tb
+view                                    layout
+runDir                                  /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026
+logFile                                 /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/PIPO1.LOG
+techLib                                 gpdk045
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /mnt/apps/prebuilt/EDA/designkits/GPDK/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+userSkillFile                           /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+
+INFO (XSTRM-223): 1. Translating stdVia gpdk045/M1_PO/layout as STRUCTURE M1_PO_CDNS_1.
+INFO (XSTRM-223): 2. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_2.
+INFO (XSTRM-223): 3. Translating stdVia gpdk045/M2_M1/layout as STRUCTURE M2_M1_CDNS_3.
+INFO (XSTRM-223): 4. Translating cellView gpdk045/pmos2v/layout as STRUCTURE pmos2v_CDNS_4.
+INFO (XSTRM-223): 5. Translating cellView LAB2026/tb/layout as STRUCTURE tb.
+INFO (XSTRM-180): You have not used the '-objectMap' option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the '-objectMap' option to translate/preserve these objects using XStream.
+
+Summary of Objects Translated:
+	Scalar Instances:                       5
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  7
+	Rectangles:                             119
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           11
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               15
+	Text:                                   3
+	TextDisplay:                            0
+	Cells:                                  5
+
+Elapsed Time: 0.3s   User Time: 0.1s   CPU Time: 0.0s   Peak VM: 5444KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '1' warning(s) found.

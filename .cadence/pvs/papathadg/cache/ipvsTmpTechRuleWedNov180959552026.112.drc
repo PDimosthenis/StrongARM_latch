@@ -1,0 +1,1 @@
+technology "gpdk045_pvs" -ruleSet "default" -techLib "/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/pvtech.lib";

@@ -1,0 +1,58 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : tb                                           *
+* Netlisted  : Wed Nov 18 10:54:16 2026                     *
+* PVS Version: 21.12-s022 Wed Feb 9 12:12:42 PST 2022      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MP(g45p2svt) _pmos2v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: M1_PO_CDNS_1                                    *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt M1_PO_CDNS_1 1
+** N=1 EP=1 FDC=0
+.ends M1_PO_CDNS_1
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: M2_M1_CDNS_2                                    *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt M2_M1_CDNS_2 1
+** N=1 EP=1 FDC=0
+.ends M2_M1_CDNS_2
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmos2v_CDNS_4                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmos2v_CDNS_4 1 2 3 4
+*.DEVICECLIMB
+** N=4 EP=4 FDC=0
+.ends pmos2v_CDNS_4
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: tb                                              *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt tb IN_BIAS I_OUT Vdd
+** N=4 EP=3 FDC=5
+X0 IN_BIAS M1_PO_CDNS_1 $T=2540 -2460 0 0 $X=2340 $Y=-2700
+X1 IN_BIAS M1_PO_CDNS_1 $T=4580 -2460 0 0 $X=4380 $Y=-2700
+X2 IN_BIAS M1_PO_CDNS_1 $T=6640 -2460 0 0 $X=6440 $Y=-2700
+X3 IN_BIAS M1_PO_CDNS_1 $T=8680 -2460 0 0 $X=8480 $Y=-2700
+X4 IN_BIAS M1_PO_CDNS_1 $T=10720 -2460 0 0 $X=10520 $Y=-2700
+X5 Vdd M2_M1_CDNS_2 $T=2160 -3300 0 0 $X=2080 $Y=-3700
+X6 Vdd M2_M1_CDNS_2 $T=4200 -3300 0 0 $X=4120 $Y=-3700
+X7 Vdd M2_M1_CDNS_2 $T=6260 -3300 0 0 $X=6180 $Y=-3700
+X8 Vdd M2_M1_CDNS_2 $T=8300 -3300 0 0 $X=8220 $Y=-3700
+X9 Vdd M2_M1_CDNS_2 $T=10340 -3300 0 0 $X=10260 $Y=-3700
+X10 Vdd IN_BIAS I_OUT 4 pmos2v_CDNS_4 $T=2340 -3700 0 0 $X=1560 $Y=-4180
+X11 Vdd IN_BIAS I_OUT 4 pmos2v_CDNS_4 $T=4380 -3700 0 0 $X=3600 $Y=-4180
+X12 Vdd IN_BIAS IN_BIAS 4 pmos2v_CDNS_4 $T=6440 -3700 0 0 $X=5660 $Y=-4180
+X13 Vdd IN_BIAS I_OUT 4 pmos2v_CDNS_4 $T=8480 -3700 0 0 $X=7700 $Y=-4180
+X14 Vdd IN_BIAS I_OUT 4 pmos2v_CDNS_4 $T=10520 -3700 0 0 $X=9740 $Y=-4180
+M0 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=5.89335 scb=0.00129258 scc=1.30088e-06 $X=2340 $Y=-3700 $dt=0
+M1 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=4.73157 scb=0.000682928 scc=5.62709e-07 $X=4380 $Y=-3700 $dt=0
+M2 IN_BIAS IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=4.73157 scb=0.000682928 scc=5.62709e-07 $X=6440 $Y=-3700 $dt=0
+M3 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=4.73157 scb=0.000682928 scc=5.62709e-07 $X=8480 $Y=-3700 $dt=0
+M4 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=6.0437 scb=0.00144208 scc=1.73404e-06 $X=10520 $Y=-3700 $dt=0
+.ends tb

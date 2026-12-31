@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+LAB2026/tb/schematic tb
+$endmodel
+$net
+$endnet
+$param
+$endparam

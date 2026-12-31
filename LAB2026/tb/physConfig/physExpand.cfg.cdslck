@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      papathadg
+HostName                       cn88.it.auth.gr
+ProcessIdentifier              2004398
+ProcessCreationTime_UTC        1794991815
+ProcessCreationTime_Readable   Wed Nov 18 10:50:15 2026 EET
+AppIdentifier                  /mnt/apps/prebuilt/EDA/cadence/2022-23/RHELx86/IC/tools/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       
+FilePathUsedToEditLock         /home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/tb/physConfig/physExpand.cfg
+TimeEditLocked                 Wed Nov 18 10:50:33 2026 EET

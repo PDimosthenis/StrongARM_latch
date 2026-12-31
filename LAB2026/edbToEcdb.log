@@ -1,0 +1,17 @@
+
+/mnt/apps/prebuilt/EDA/cadence/2022-23/RHELx86/PVS/tools.lnx86/pvs/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : tb_2010241.db
+ECDB dir        : ./
+Top Cell        : tb
+CDL netlist     : svdb/tb.net
+Layer map file  : svdb/tb.ecdbmap
+Text map file   : svdb/tb.ports
+Dependency map  : tb.lmap.perc
+Lvs file        : svdb/tb.lvsfile
+Float net file  : .tb.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : tb_2010241

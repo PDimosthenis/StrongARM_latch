@@ -1,0 +1,5 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary tb
+I_OUT 3 I_OUT 4800 -4510 metal1_conn
+IN_BIAS 1 IN_BIAS 7040 -3300 metal1_conn
+Vdd 2 Vdd 1340 -1820 metal1_conn

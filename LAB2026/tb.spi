@@ -1,0 +1,21 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : tb                                           *
+* Netlisted  : Wed Nov 18 10:54:16 2026                     *
+* PVS Version: 21.12-s022 Wed Feb 9 12:12:42 PST 2022      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MP(g45p2svt) _pmos2v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: tb                                              *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt tb IN_BIAS I_OUT Vdd
+** N=4 EP=3 FDC=5
+M0 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=5.89335 scb=0.00129258 scc=1.30088e-06 $X=2340 $Y=-3700 $dt=0
+M1 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=4.73157 scb=0.000682928 scc=5.62709e-07 $X=4380 $Y=-3700 $dt=0
+M2 IN_BIAS IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=4.73157 scb=0.000682928 scc=5.62709e-07 $X=6440 $Y=-3700 $dt=0
+M3 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=4.73157 scb=0.000682928 scc=5.62709e-07 $X=8480 $Y=-3700 $dt=0
+M4 I_OUT IN_BIAS Vdd Vdd g45p2svt L=2e-07 W=4e-07 AD=6e-14 AS=6e-14 PD=1.1e-06 PS=1.1e-06 fw=4e-07 sa=1.5e-07 sb=1.5e-07 sca=6.0437 scb=0.00144208 scc=1.73404e-06 $X=10520 $Y=-3700 $dt=0
+.ends tb

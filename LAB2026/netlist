@@ -1,0 +1,34 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  LAB2026
+* Top Cell Name: tb
+* View Name:     schematic
+* Netlisted on:  Nov 18 10:54:12 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: LAB2026
+* Cell Name:    tb
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT tb IN_BIAS I_OUT Vdd
+*.PININFO IN_BIAS:O I_OUT:O Vdd:B
+MM2 I_OUT IN_BIAS Vdd Vdd g45p2svt m=4 l=200n w=400n
+MM3 IN_BIAS IN_BIAS Vdd Vdd g45p2svt m=1 l=200n w=400n
+.ENDS
+

@@ -1,0 +1,24 @@
+Parameters:
+	-runDir
+	/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026
+	-ossdir
+	/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/
+	-cellmap
+	/home/p/papathadg/prj/virtuoso-6.1.8-2022-23/LAB2026/lay_cellMap.txt
+	-ppid
+	2004398
+	-form
+	-viewer
+	virtuoso
+	-schview
+	schematic
+	-tag
+	unknown
+
+
+Checking out SoftShare license Phys_Ver_Sys_Results_Mgr 21.1 Qty: 1 ... failed.
+Checking out SoftShare license Pegasus_RV 21.1 Qty: 1 ... succeeded (1s).
+starting pvsProbeServer: port= 48621
+Starting probe server on port: 48621
+Checking in SoftShare license Pegasus_RV ... succeeded (1s).
+Fatal error: glibc detected an invalid stdio handle
